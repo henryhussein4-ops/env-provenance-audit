@@ -1,0 +1,10 @@
+[project]
+name = "env-provenance-audit"
+version = "0.1.0"
+description = "Inspect AI eval: environment provenance audit"
+requires-python = ">=3.10"
+dependencies = ["inspect_ai>=0.3.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
