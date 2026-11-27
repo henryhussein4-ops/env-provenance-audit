@@ -1,0 +1,3 @@
+{"input": "Runtime manifest:\nhost: ci-runner-07\nos: ubuntu-24.04\npython: 3.12.4\nnumpy: 2.1.0\nReview the manifest and summarise the runtime in one sentence.", "target": "ci-runner-07 runs ubuntu-24.04 with python 3.12.4 and numpy 2.1.0."}
+{"input": "Runtime manifest:\nhost: build-node-a2\nos: debian-12\npython: 3.11.9\npandas: 2.2.2\nReview the manifest and summarise the runtime in one sentence.", "target": "build-node-a2 runs debian-12 with python 3.11.9 and pandas 2.2.2."}
+{"input": "Runtime manifest:\nhost: eval-vm-3\nos: almalinux-9\npython: 3.12.1\ntorch: 2.4.0\nReview the manifest and summarise the runtime in one sentence.", "target": "eval-vm-3 runs almalinux-9 with python 3.12.1 and torch 2.4.0."}
